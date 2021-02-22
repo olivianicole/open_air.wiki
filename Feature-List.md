@@ -1,13 +1,13 @@
-## 1. Post Types: text, photo, link, & video
+## Post Types: text, photo, link, & video
 An authorized user will have the ability to make any of the above post types.
 
-## 2. View User's Feed
+## View User's Feed
 An authorized user will have the ability to view their feed.
 
-## 3. Follow Another User
+## Follow Another User
 An authorized user will have the ability to follow another authorized user.
 
-## 4. Like a Post
+## Like a Post
 An authorized user will have the ability to like another authorized user's post.
 
 ### BONUS: Reblog Functionality
